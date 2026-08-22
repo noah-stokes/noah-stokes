@@ -15,9 +15,16 @@ Here are some ideas to get you started:
 
 # Hey, I'm Noah 👋
 
-I'm a 3A Computer Science student at the University of Waterloo interested in **full-stack development, AI, and infrastructure**.
+I'm a Computer Science student at the University of Waterloo interested in **full-stack development, AI, and infrastructure**.
 
 Currently looking for **Winter 2027 software engineering internships**.
+
+### Experience
+
+* **Software Engineering Intern — Correctional Service Canada**
+  Building AI-powered internal tools with Azure AI Foundry, retrieval systems, and real-time speech features.
+* **Junior Software Developer — TUQ Inc.**
+  Built full-stack conversational workflows with Rails, PostgreSQL, vector search, and automated testing.
 
 ### Projects
 
@@ -26,7 +33,7 @@ Currently looking for **Winter 2027 software engineering internships**.
 
 ### Tech
 
-TypeScript · Python · React · FastAPI · Node.js · PostgreSQL · Docker · Azure
+TypeScript · JavaScript · Python · Java · React · FastAPI · Node.js · PostgreSQL · Docker · AWS · Azure
 
 Outside of software, I've been into **weightlifting for 4+ years**.
 
