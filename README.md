@@ -35,7 +35,5 @@ Currently looking for **Winter 2027 software engineering internships**.
 
 TypeScript · JavaScript · Python · Java · React · FastAPI · Node.js · PostgreSQL · Docker · AWS · Azure
 
-Outside of software, I've been into **weightlifting for 4+ years**.
-
 [LinkedIn](https://linkedin.com/in/noah-stokes-603109254) · [nstokes@uwaterloo.ca](mailto:nstokes@uwaterloo.ca)
 
