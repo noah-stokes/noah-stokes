@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 I'm a Computer Science student at the University of Waterloo interested in **full-stack development, AI, and infrastructure**.
 
-Currently looking for **Winter 2027 software engineering internships**.
+Currently open to **2027 software engineering internships**.
 
 ### Experience
 
