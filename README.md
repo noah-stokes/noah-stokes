@@ -13,27 +13,22 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hey, I'm Noah 👋
+# Hey, I'm Noah
 
-I'm a Computer Science student at the University of Waterloo interested in **full-stack development, AI, and infrastructure**.
+CS student at the University of Waterloo interested in backend engineering, infrastructure, distributed systems, and performance engineering, particularly databases and ML systems.
 
-Currently open to **2027 software engineering internships**.
-
-### Experience
-
-* **Software Engineering Intern — Correctional Service Canada**
-  Building AI-powered internal tools with Azure AI Foundry, retrieval systems, and real-time speech features.
-* **Junior Software Developer — TUQ Inc.**
-  Built full-stack conversational workflows with Rails, PostgreSQL, vector search, and automated testing.
+Open to future software engineering internships in these areas.
 
 ### Projects
 
-* **[Systemic](https://github.com/noah-stokes/systemic)** — A VS Code extension for exploring and understanding codebases, built with TypeScript, React, Python, and FastAPI.
-* **[Overhand](https://github.com/noah-stokes/overhand)** — Turns handwritten notes into structured LaTeX and PDFs using React, FastAPI, OpenCV, and Pillow.
+- **[kvgoDB](https://github.com/noah-stokes/kvgoDB)**: Persistent key-value database built from scratch in Go over TCP. Implements an LSM tree, write-ahead logging, SSTable compaction, Bloom filters, and sparse indexing. Achieves 2.4K ops/s at 24 ms p99 with durable writes.
+- **[ServeLLM](https://github.com/noah-stokes/servellm)**: LLM inference engine built with C++20, CUDA, Python, and Triton. Implements continuous batching, paged KV caching, CUDA Graphs, and NCCL tensor parallelism. Achieves 621 output tokens/s on SmolLM2-1.7B across two NVIDIA A40s.
+- **[Systemic](https://github.com/noah-stokes/systemic)**: VS Code extension for exploring and understanding codebases, built with TypeScript, React, Python, and FastAPI.
 
-### Tech
+### Experience
 
-TypeScript · JavaScript · Python · Java · React · FastAPI · Node.js · PostgreSQL · Docker · AWS · Azure
+- **CIBC** | Incoming Cloud Engineering Intern (Winter 2027)
+- **Government of Canada** | Software Engineering Intern (Summer 2026)
+- **TUQ Inc.** | Junior Software Developer (Fall 2025)
 
-[LinkedIn](https://linkedin.com/in/noah-stokes-603109254) · [nstokes@uwaterloo.ca](mailto:nstokes@uwaterloo.ca)
-
+[LinkedIn](https://linkedin.com/in/noah-stokes-603109254) · [Email](mailto:nstokes@uwaterloo.ca)
